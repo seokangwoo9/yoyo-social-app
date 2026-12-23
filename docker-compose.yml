@@ -6,7 +6,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:-yoyo}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-yoyo_dev_password}
     ports:
-      - "15432:5432"
+      - "127.0.0.1:15432:5432"
     volumes:
       - yoyo_postgres_data:/var/lib/postgresql/data
     healthcheck:
@@ -18,7 +18,7 @@ services:
   redis:
     image: redis:7-alpine
     ports:
-      - "16379:6379"
+      - "127.0.0.1:16379:6379"
     volumes:
       - yoyo_redis_data:/data
 
@@ -29,8 +29,8 @@ services:
       MINIO_ROOT_USER: ${MINIO_ROOT_USER:-yoyo_minio}
       MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-yoyo_minio_password}
     ports:
-      - "9100:9000"
-      - "9101:9001"
+      - "127.0.0.1:9100:9000"
+      - "127.0.0.1:9101:9001"
     volumes:
       - yoyo_minio_data:/data
 
