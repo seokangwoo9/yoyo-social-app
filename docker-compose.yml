@@ -1,0 +1,59 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-yoyo}
+      POSTGRES_USER: ${POSTGRES_USER:-yoyo}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-yoyo_dev_password}
+    ports:
+      - "15432:5432"
+    volumes:
+      - yoyo_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-yoyo} -d ${POSTGRES_DB:-yoyo}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "16379:6379"
+    volumes:
+      - yoyo_redis_data:/data
+
+  minio:
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-yoyo_minio}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-yoyo_minio_password}
+    ports:
+      - "9100:9000"
+      - "9101:9001"
+    volumes:
+      - yoyo_minio_data:/data
+
+  livekit:
+    image: livekit/livekit-server@sha256:2c13cbf2edcbf13ea7b20d05c10b394d04d8fb3fe358269cff845a90b4de9576
+    profiles: [rtc]
+    environment:
+      LIVEKIT_KEYS: "${LIVEKIT_API_KEY:-local}: ${LIVEKIT_API_SECRET:-}"
+      LIVEKIT_CONFIG: |
+        port: 17880
+        bind_addresses: ["0.0.0.0"]
+        rtc:
+          tcp_port: 17881
+          udp_port: 17882
+          use_external_ip: false
+          node_ip: ${RTC_NODE_IP-10.0.2.2}
+          enable_loopback_candidate: false
+    ports:
+      - "127.0.0.1:17880:17880"
+      - "${RTC_MEDIA_BIND:-127.0.0.1}:17881:17881"
+      - "${RTC_MEDIA_BIND:-127.0.0.1}:17882:17882/udp"
+
+volumes:
+  yoyo_postgres_data:
+  yoyo_redis_data:
+  yoyo_minio_data:

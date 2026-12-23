@@ -1,0 +1,16 @@
+{
+  "name": "yoyo-social-app",
+  "private": true,
+  "scripts": {
+    "api:dev": "npm --prefix apps/api run start:dev",
+    "api:test": "npm --prefix apps/api test",
+    "admin:dev": "npm --prefix apps/admin run dev -- --port 3001",
+    "admin:build": "npm --prefix apps/admin run build",
+    "mobile:run": "cd apps/mobile && flutter run",
+    "mobile:test": "cd apps/mobile && flutter test",
+    "infra:up": "node scripts/infra.mjs",
+    "infra:rtc": "node scripts/infra.mjs rtc",
+    "infra:down": "docker compose --profile rtc down",
+    "format": "npm --prefix apps/api run format"
+  }
+}

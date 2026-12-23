@@ -1,0 +1,879 @@
+{
+ "packs": [
+  {
+   "id": 1,
+   "title": "云朵邮局",
+   "slogan": "有一封来自云端的信",
+   "tags": "蓝天 小狗 邮递员 治愈 彩虹",
+   "fm": 12,
+   "fp": 80,
+   "bm": 10,
+   "bp": 60,
+   "style": {
+    "ink": "#16456c",
+    "accent": "#1968ae",
+    "tint": "#ebf7ff",
+    "cut": [
+     39,
+     34,
+     83,
+     44
+    ],
+    "inset": [
+     18,
+     24,
+     24,
+     10
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "title": "桃桃汽水",
+   "slogan": "把甜蜜装进夏天",
+   "tags": "粉色 桃子 兔子 草莓 甜品 可爱",
+   "fm": 16,
+   "fp": 110,
+   "bm": 11,
+   "bp": 70,
+   "style": {
+    "ink": "#81324a",
+    "accent": "#ba325e",
+    "tint": "#ffeff2",
+    "cut": [
+     34,
+     34,
+     82,
+     49
+    ],
+    "inset": [
+     17,
+     25,
+     23,
+     11
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "title": "星愿列车",
+   "slogan": "下一站，银河深处",
+   "tags": "星空 月亮 猫咪 星球 浪漫 紫色",
+   "fm": 20,
+   "fp": 140,
+   "bm": 13,
+   "bp": 90,
+   "style": {
+    "ink": "#383464",
+    "accent": "#5446a5",
+    "tint": "#f1efff",
+    "cut": [
+     45,
+     31,
+     81,
+     43
+    ],
+    "inset": [
+     22,
+     21,
+     21,
+     16
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "title": "青竹茶会",
+   "slogan": "来竹林喝一杯茶",
+   "tags": "绿色 竹子 熊猫 国风 茶园",
+   "fm": 24,
+   "fp": 170,
+   "bm": 15,
+   "bp": 100,
+   "style": {
+    "ink": "#255a46",
+    "accent": "#277355",
+    "tint": "#e5f7ec",
+    "cut": [
+     35,
+     29,
+     80,
+     46
+    ],
+    "inset": [
+     20,
+     18,
+     21,
+     11
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "title": "霓虹电玩",
+   "slogan": "和你联机，快乐加倍",
+   "tags": "像素 机器人 猫咪 游戏 耳机 科技",
+   "fm": 30,
+   "fp": 220,
+   "bm": 18,
+   "bp": 120,
+   "style": {
+    "ink": "#403067",
+    "accent": "#6d34af",
+    "tint": "#f1eaff",
+    "cut": [
+     34,
+     30,
+     82,
+     44
+    ],
+    "inset": [
+     19,
+     23,
+     20,
+     13
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "kind": "face",
+   "id": 0,
+   "title": "系统头像 1",
+   "asset": "art/face0.webp"
+  },
+  {
+   "kind": "face",
+   "id": 1,
+   "title": "系统头像 2",
+   "asset": "art/face1.webp"
+  },
+  {
+   "kind": "face",
+   "id": 2,
+   "title": "系统头像 3",
+   "asset": "art/face2.webp"
+  },
+  {
+   "kind": "face",
+   "id": 3,
+   "title": "系统头像 4",
+   "asset": "art/face3.webp"
+  },
+  {
+   "kind": "face",
+   "id": 4,
+   "title": "系统头像 5",
+   "asset": "art/face4.webp"
+  },
+  {
+   "kind": "face",
+   "id": 5,
+   "title": "系统头像 6",
+   "asset": "art/face5.webp"
+  },
+  {
+   "kind": "face",
+   "id": 6,
+   "title": "系统头像 7",
+   "asset": "art/face6.webp"
+  },
+  {
+   "kind": "face",
+   "id": 7,
+   "title": "系统头像 8",
+   "asset": "art/face7.webp"
+  },
+  {
+   "kind": "face",
+   "id": 8,
+   "title": "系统头像 9",
+   "asset": "art/face8.webp"
+  },
+  {
+   "kind": "cover",
+   "id": 0,
+   "title": "经典背景 1",
+   "asset": "art/cover0.webp"
+  },
+  {
+   "kind": "cover",
+   "id": 1,
+   "title": "经典背景 2",
+   "asset": "art/cover1.webp"
+  },
+  {
+   "kind": "cover",
+   "id": 2,
+   "title": "经典背景 3",
+   "asset": "art/cover2.webp"
+  },
+  {
+   "kind": "cover",
+   "id": 3,
+   "title": "经典背景 4",
+   "asset": "art/cover3.webp"
+  },
+  {
+   "kind": "cover",
+   "id": 4,
+   "title": "经典背景 5",
+   "asset": "art/cover4.webp"
+  },
+  {
+   "kind": "cover",
+   "id": 5,
+   "title": "经典背景 6",
+   "asset": "art/cover5.webp"
+  },
+  {
+   "kind": "cover",
+   "id": 6,
+   "title": "经典背景 7",
+   "asset": "art/cover6.webp"
+  },
+  {
+   "kind": "cover",
+   "id": 7,
+   "title": "经典背景 8",
+   "asset": "art/cover7.webp"
+  },
+  {
+   "kind": "cover",
+   "id": 8,
+   "title": "经典背景 9",
+   "asset": "art/cover8.webp"
+  },
+  {
+   "kind": "gift",
+   "id": 0,
+   "title": "爱心",
+   "asset": "art/gift0.webp",
+   "price": 1
+  },
+  {
+   "kind": "gift",
+   "id": 1,
+   "title": "玫瑰",
+   "asset": "art/gift1.webp",
+   "price": 2
+  },
+  {
+   "kind": "gift",
+   "id": 2,
+   "title": "耳机",
+   "asset": "art/gift2.webp",
+   "price": 5
+  },
+  {
+   "kind": "gift",
+   "id": 3,
+   "title": "星月",
+   "asset": "art/gift3.webp",
+   "price": 8
+  },
+  {
+   "kind": "gift",
+   "id": 4,
+   "title": "奶茶",
+   "asset": "art/gift4.webp",
+   "price": 10
+  },
+  {
+   "kind": "gift",
+   "id": 5,
+   "title": "皇冠",
+   "asset": "art/gift5.webp",
+   "price": 15
+  },
+  {
+   "kind": "gift",
+   "id": 6,
+   "title": "跑车",
+   "asset": "art/gift6.webp",
+   "price": 20
+  },
+  {
+   "kind": "gift",
+   "id": 7,
+   "title": "城堡",
+   "asset": "art/gift7.webp",
+   "price": 30
+  },
+  {
+   "kind": "gift",
+   "id": 8,
+   "title": "火箭",
+   "asset": "art/gift8.webp",
+   "price": 50
+  },
+  {
+   "kind": "sticker",
+   "id": 0,
+   "title": "爱心",
+   "asset": "art/gift0.webp"
+  },
+  {
+   "kind": "sticker",
+   "id": 1,
+   "title": "玫瑰",
+   "asset": "art/gift1.webp"
+  },
+  {
+   "kind": "sticker",
+   "id": 2,
+   "title": "耳机",
+   "asset": "art/gift2.webp"
+  },
+  {
+   "kind": "sticker",
+   "id": 3,
+   "title": "星月",
+   "asset": "art/gift3.webp"
+  },
+  {
+   "kind": "sticker",
+   "id": 4,
+   "title": "奶茶",
+   "asset": "art/gift4.webp"
+  },
+  {
+   "kind": "sticker",
+   "id": 5,
+   "title": "皇冠",
+   "asset": "art/gift5.webp"
+  },
+  {
+   "kind": "sticker",
+   "id": 6,
+   "title": "跑车",
+   "asset": "art/gift6.webp"
+  },
+  {
+   "kind": "sticker",
+   "id": 7,
+   "title": "城堡",
+   "asset": "art/gift7.webp"
+  },
+  {
+   "kind": "sticker",
+   "id": 8,
+   "title": "火箭",
+   "asset": "art/gift8.webp"
+  },
+  {
+   "kind": "category",
+   "id": 0,
+   "title": "轻松聊天"
+  },
+  {
+   "kind": "category",
+   "id": 1,
+   "title": "游戏组队"
+  },
+  {
+   "kind": "category",
+   "id": 2,
+   "title": "音乐"
+  },
+  {
+   "kind": "category",
+   "id": 3,
+   "title": "陪伴"
+  },
+  {
+   "kind": "category",
+   "id": 4,
+   "title": "学习"
+  },
+  {
+   "kind": "status",
+   "id": 0,
+   "title": "在线"
+  },
+  {
+   "kind": "status",
+   "id": 1,
+   "title": "隐身"
+  },
+  {
+   "kind": "status",
+   "id": 2,
+   "title": "忙碌"
+  },
+  {
+   "kind": "status",
+   "id": 3,
+   "title": "离开"
+  },
+  {
+   "kind": "status",
+   "id": 4,
+   "title": "请勿打扰"
+  },
+  {
+   "kind": "status",
+   "id": 5,
+   "title": "我在线上"
+  },
+  {
+   "kind": "status",
+   "id": 6,
+   "title": "听歌中"
+  },
+  {
+   "kind": "status",
+   "id": 7,
+   "title": "学习中"
+  },
+  {
+   "kind": "status",
+   "id": 8,
+   "title": "游戏中"
+  },
+  {
+   "kind": "status",
+   "id": 9,
+   "title": "睡觉中"
+  },
+  {
+   "kind": "status",
+   "id": 10,
+   "title": "摸鱼中"
+  },
+  {
+   "kind": "status",
+   "id": 11,
+   "title": "运动中"
+  },
+  {
+   "kind": "status",
+   "id": 12,
+   "title": "可聊天"
+  },
+  {
+   "kind": "status",
+   "id": 13,
+   "title": "旅行中"
+  },
+  {
+   "kind": "reaction",
+   "id": 0,
+   "title": "👍"
+  },
+  {
+   "kind": "reaction",
+   "id": 1,
+   "title": "❤️"
+  },
+  {
+   "kind": "reaction",
+   "id": 2,
+   "title": "😂"
+  },
+  {
+   "kind": "reaction",
+   "id": 3,
+   "title": "👏"
+  },
+  {
+   "kind": "reaction",
+   "id": 4,
+   "title": "🤝"
+  },
+  {
+   "kind": "reaction",
+   "id": 5,
+   "title": "😯"
+  },
+  {
+   "kind": "emoji",
+   "id": 0,
+   "title": "😀"
+  },
+  {
+   "kind": "emoji",
+   "id": 1,
+   "title": "😃"
+  },
+  {
+   "kind": "emoji",
+   "id": 2,
+   "title": "😄"
+  },
+  {
+   "kind": "emoji",
+   "id": 3,
+   "title": "😁"
+  },
+  {
+   "kind": "emoji",
+   "id": 4,
+   "title": "😆"
+  },
+  {
+   "kind": "emoji",
+   "id": 5,
+   "title": "😅"
+  },
+  {
+   "kind": "emoji",
+   "id": 6,
+   "title": "😂"
+  },
+  {
+   "kind": "emoji",
+   "id": 7,
+   "title": "🤣"
+  },
+  {
+   "kind": "emoji",
+   "id": 8,
+   "title": "🥲"
+  },
+  {
+   "kind": "emoji",
+   "id": 9,
+   "title": "😊"
+  },
+  {
+   "kind": "emoji",
+   "id": 10,
+   "title": "😇"
+  },
+  {
+   "kind": "emoji",
+   "id": 11,
+   "title": "🙂"
+  },
+  {
+   "kind": "emoji",
+   "id": 12,
+   "title": "🙃"
+  },
+  {
+   "kind": "emoji",
+   "id": 13,
+   "title": "😉"
+  },
+  {
+   "kind": "emoji",
+   "id": 14,
+   "title": "😌"
+  },
+  {
+   "kind": "emoji",
+   "id": 15,
+   "title": "😍"
+  },
+  {
+   "kind": "emoji",
+   "id": 16,
+   "title": "🥰"
+  },
+  {
+   "kind": "emoji",
+   "id": 17,
+   "title": "😘"
+  },
+  {
+   "kind": "emoji",
+   "id": 18,
+   "title": "😋"
+  },
+  {
+   "kind": "emoji",
+   "id": 19,
+   "title": "😜"
+  },
+  {
+   "kind": "emoji",
+   "id": 20,
+   "title": "🤓"
+  },
+  {
+   "kind": "emoji",
+   "id": 21,
+   "title": "😎"
+  },
+  {
+   "kind": "emoji",
+   "id": 22,
+   "title": "🥳"
+  },
+  {
+   "kind": "emoji",
+   "id": 23,
+   "title": "🤩"
+  },
+  {
+   "kind": "emoji",
+   "id": 24,
+   "title": "🥹"
+  },
+  {
+   "kind": "emoji",
+   "id": 25,
+   "title": "😢"
+  },
+  {
+   "kind": "emoji",
+   "id": 26,
+   "title": "😭"
+  },
+  {
+   "kind": "emoji",
+   "id": 27,
+   "title": "😤"
+  },
+  {
+   "kind": "emoji",
+   "id": 28,
+   "title": "🤔"
+  },
+  {
+   "kind": "emoji",
+   "id": 29,
+   "title": "🫡"
+  },
+  {
+   "kind": "emoji",
+   "id": 30,
+   "title": "😴"
+  },
+  {
+   "kind": "emoji",
+   "id": 31,
+   "title": "🙈"
+  },
+  {
+   "kind": "emoji",
+   "id": 32,
+   "title": "🫶"
+  },
+  {
+   "kind": "emoji",
+   "id": 33,
+   "title": "👍"
+  },
+  {
+   "kind": "emoji",
+   "id": 34,
+   "title": "👏"
+  },
+  {
+   "kind": "emoji",
+   "id": 35,
+   "title": "🙏"
+  },
+  {
+   "kind": "emoji",
+   "id": 36,
+   "title": "🤝"
+  },
+  {
+   "kind": "emoji",
+   "id": 37,
+   "title": "🎉"
+  },
+  {
+   "kind": "emoji",
+   "id": 38,
+   "title": "❤️"
+  },
+  {
+   "kind": "emoji",
+   "id": 39,
+   "title": "💙"
+  },
+  {
+   "kind": "emoji",
+   "id": 40,
+   "title": "💛"
+  },
+  {
+   "kind": "emoji",
+   "id": 41,
+   "title": "💚"
+  },
+  {
+   "kind": "emoji",
+   "id": 42,
+   "title": "🌹"
+  },
+  {
+   "kind": "emoji",
+   "id": 43,
+   "title": "🎂"
+  },
+  {
+   "kind": "emoji",
+   "id": 44,
+   "title": "🎧"
+  },
+  {
+   "kind": "emoji",
+   "id": 45,
+   "title": "☀️"
+  },
+  {
+   "kind": "emoji",
+   "id": 46,
+   "title": "🌙"
+  },
+  {
+   "kind": "emoji",
+   "id": 47,
+   "title": "⭐️"
+  },
+  {
+   "kind": "emoji",
+   "id": 48,
+   "title": "🐶"
+  },
+  {
+   "kind": "emoji",
+   "id": 49,
+   "title": "🐱"
+  },
+  {
+   "kind": "emoji",
+   "id": 50,
+   "title": "🐼"
+  },
+  {
+   "kind": "emoji",
+   "id": 51,
+   "title": "🚀"
+  },
+  {
+   "kind": "emoji",
+   "id": 52,
+   "title": "🏀"
+  },
+  {
+   "kind": "emoji",
+   "id": 53,
+   "title": "🥤"
+  },
+  {
+   "kind": "emoji",
+   "id": 54,
+   "title": "🍉"
+  },
+  {
+   "kind": "emoji",
+   "id": 55,
+   "title": "🌊"
+  },
+  {
+   "kind": "brand",
+   "id": 0,
+   "title": "登录与官方头像",
+   "asset": "art/mascot.webp"
+  },
+  {
+   "kind": "brand",
+   "id": 1,
+   "title": "通话背景",
+   "asset": "art/night.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 0,
+   "title": "气泡",
+   "asset": "dress/entry0.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 1,
+   "title": "头像框",
+   "asset": "dress/entry1.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 2,
+   "title": "主题",
+   "asset": "dress/entry2.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 3,
+   "title": "名片",
+   "asset": "dress/entry3.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 4,
+   "title": "背景",
+   "asset": "dress/entry4.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 5,
+   "title": "套装",
+   "asset": "dress/entry5.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 6,
+   "title": "收藏",
+   "asset": "dress/entry6.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 7,
+   "title": "商城扩展",
+   "asset": "dress/entry7.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 8,
+   "title": "首页",
+   "asset": "dress/entry8.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 9,
+   "title": "种草",
+   "asset": "dress/entry9.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 10,
+   "title": "分类",
+   "asset": "dress/entry10.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 11,
+   "title": "我的",
+   "asset": "dress/entry11.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 12,
+   "title": "装扮标识",
+   "asset": "dress/entry12.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 13,
+   "title": "商城扩展 2",
+   "asset": "dress/entry13.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 14,
+   "title": "已拥有",
+   "asset": "dress/entry14.webp"
+  },
+  {
+   "kind": "entry",
+   "id": 15,
+   "title": "购买记录",
+   "asset": "dress/entry15.webp"
+  }
+ ]
+}
